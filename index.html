@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work & Personal To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>To-Do List</h1>
+
+  <div class="search-container">
+    <input type="text" id="search" placeholder="Search tasks...">
+    <span class="search-icon">🔍</span>
+  </div>
+
+  <div class="container">
+    <!-- Work Section -->
+    <div class="section">
+      <h2>Work</h2>
+      <div class="input-group">
+        <input type="text" id="work-task" placeholder="Add task..">
+        <input type="date" id="work-date">
+        <input type="text" id="work-time" placeholder="HH:MM">
+        <select id="work-ampm">
+            <option>AM</option>
+            <option>PM</option>
+        </select>
+        <select id="work-priority">
+          <option>Normal</option>
+          <option>High</option>
+          <option>Low</option>
+        </select>
+        <button onclick="addTask('work')">Add</button>
+      </div>
+      <ul id="work-list"></ul>
+    </div>
+
+    <!-- Personal Section -->
+    <div class="section">
+      <h2>Personal</h2>
+      <div class="input-group">
+        <input type="text" id="personal-task" placeholder="Add task..">
+        <input type="date" id="personal-date">
+        <input type="text" id="personal-time" placeholder="HH:MM">
+        <select id="personal-ampm">
+            <option>AM</option>
+            <option>PM</option>
+        </select>
+        <select id="personal-priority">
+          <option>Normal</option>
+          <option>High</option>
+          <option>Low</option>
+        </select>
+        <button onclick="addTask('personal')">Add</button>
+      </div>
+      <ul id="personal-list"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
